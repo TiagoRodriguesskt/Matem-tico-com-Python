@@ -1,0 +1,8 @@
+Bibliotecas usada nesse campo de estudos.
+numoy --> Computação cientiifica,
+math --> Funções matemáticas,
+fractions --> Manipulação de frações,
+sympy --> Matemática simbólica,
+pylab --> Gráficos bidimensionais,
+matplotlib --> Figuras w gráficos,
+cmath --> Números complexos.
